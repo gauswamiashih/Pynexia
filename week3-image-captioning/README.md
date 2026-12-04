@@ -19,3 +19,7 @@ python image_captioner.py --image path/to/photo.jpg
 # Run with auto-generated sample scene (headless save)
 python image_captioner.py --no-gui --save output_caption.png
 ```
+
+## Demo Preview
+
+![Image Captioning Output](./output_caption.png)

@@ -33,3 +33,7 @@ python emotion_detector.py --image face.jpg --output emotion_result.jpg
 
 ## Expected Output
 - Color-coded bounding boxes around each detected face, labeled with the predicted emotion and confidence percentage (e.g., `Happy (94.2%)`), alongside a live FPS overlay.
+
+## Demo Preview
+
+![Facial Emotion Detection Demo](./demo.jpg)

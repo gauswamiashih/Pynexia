@@ -43,3 +43,7 @@ Step  4: Pour 1L from Jug 2 -> Jug 1      -> State: (4, 2)
 --- Water Jug Problem (Jug 1: 4L, Jug 2: 6L, Target: 3L) ---
 No solution exists to measure 3L using 4L and 6L jugs.
 ```
+
+## Demo Preview
+
+![Water Jug Problem Demo](./demo.png)

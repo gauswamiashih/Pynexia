@@ -43,3 +43,7 @@ python face_recognition_app.py --image sample.jpg --output result.jpg
 
 ## Expected Output
 - Live preview window displaying green bounding boxes with `Name (Confidence%)` for recognized faces, orange bounding boxes for `Unknown`, and a real-time FPS counter in the top-left corner.
+
+## Demo Preview
+
+![Face Detection & Recognition Demo](./demo.jpg)

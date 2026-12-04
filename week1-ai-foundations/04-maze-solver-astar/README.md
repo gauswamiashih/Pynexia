@@ -51,3 +51,7 @@ S . . # . . . .
 
 Result: No path found! The goal 'G' is blocked or unreachable from 'S'.
 ```
+
+## Demo Preview
+
+![Maze Solver A* Demo](./demo.png)

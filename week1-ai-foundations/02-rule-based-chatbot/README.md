@@ -42,3 +42,7 @@ Bot: I'm not sure I understand that yet. Try asking about 'internship', 'time', 
 You: bye
 Bot: Goodbye! Best of luck with your Week 1 AI Foundations projects.
 ```
+
+## Demo Preview
+
+![Rule-Based Chatbot Demo](./demo.png)

@@ -37,3 +37,7 @@ python pose_estimator.py --image person.jpg --output pose_result.jpg
 
 ## Expected Output
 - Live video feed with green landmark dots, white skeletal connections, degree labels drawn beside visible elbow and knee joints, and a top-left HUD displaying FPS and exact joint angles.
+
+## Demo Preview
+
+![Human Pose Estimation Demo](./demo.jpg)

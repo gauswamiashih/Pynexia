@@ -13,3 +13,7 @@ python pptx_generator.py --topic "Artificial Intelligence in Healthcare" --slide
 ```
 
 Output `.pptx` files are saved in `output/`.
+
+## Demo Preview
+
+![AI PowerPoint Generator Demo](./demo.jpg)

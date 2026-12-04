@@ -60,3 +60,7 @@ Result: Computer wins!
 Play again? (y/n): n
 Thanks for playing!
 ```
+
+## Demo Preview
+
+![Tic-Tac-Toe AI Demo](./demo.png)

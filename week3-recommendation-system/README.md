@@ -19,3 +19,7 @@ python data/generate_ratings.py
 # Run all 3 recommendation methods for user U001
 python recommender.py --user U001 --method all --top-n 5
 ```
+
+## Demo Preview
+
+![Recommendation System Demo](./demo.png)

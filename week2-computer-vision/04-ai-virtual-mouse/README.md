@@ -37,3 +37,7 @@ python virtual_mouse.py --camera 0 --margin 100 --smooth 5.0 --pinch-dist 35 --c
 
 ## Expected Output
 - Mirrored webcam window showing the 21 hand landmarks, active control boundary box, FPS counter, and live gesture/mode status text.
+
+## Demo Preview
+
+![AI Virtual Mouse Demo](./demo.png)

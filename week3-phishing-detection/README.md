@@ -74,9 +74,10 @@ python -m src.predict --url "http://paypal.com.secure-verify-login-42.tk/login/c
 streamlit run app.py
 ```
 
-## Screenshots
+## Screenshots & Demo
 
-<!-- Add your UI & evaluation screenshots below -->
-- **Streamlit Web App — Safe URL Verdict:** `<!-- ![Safe Verdict](docs/screenshot_safe.png) -->`
-- **Streamlit Web App — Phishing URL Verdict:** `<!-- ![Phishing Verdict](docs/screenshot_phishing.png) -->`
-- **Confusion Matrix & Feature Importance:** See [`models/confusion_matrix.png`](./models/confusion_matrix.png) and [`models/feature_importance.png`](./models/feature_importance.png).
+![Streamlit Phishing Detection UI Demo](./demo.jpg)
+
+| Confusion Matrix | Feature Importance |
+|---|---|
+| ![Confusion Matrix](./models/confusion_matrix.png) | ![Feature Importance](./models/feature_importance.png) |
