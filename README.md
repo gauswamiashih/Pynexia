@@ -17,3 +17,10 @@ Windows-compatible real-time computer vision applications using OpenCV, MediaPip
 - `02-emotion-detection` — Real-time & static-image facial emotion classification (`trpakov/vit-face-expression`)
 - `03-human-pose-estimation` — MediaPipe PoseLandmarker skeleton tracking & elbow/knee joint angle math
 - `04-ai-virtual-mouse` — Touchless cursor control, pinch clicking, and scrolling via MediaPipe HandLandmarker
+
+### [Week 3: AI-Based Phishing Detection System](./week3-phishing-detection/README.md)
+Production-ready ML security system for detecting phishing URLs with lexical/structural/domain feature extraction, model evaluation plots, and a Streamlit web UI:
+- `data/generate_dataset.py` — Balanced 2,400-URL dataset generator (`url`, `label`)
+- `src/feature_extraction.py` — 16 URL features (lengths, counts, HTTPS, IP, subdomains, entropy, suspicious keywords)
+- `src/train_model.py` — Logistic Regression & Random Forest training, metrics, and PNG plots
+- `src/predict.py` & `app.py` — Reusable inference module and minimalist Streamlit dashboard
