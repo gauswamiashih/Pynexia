@@ -1,0 +1,528 @@
+user_id,item_id,title,genre,rating
+U001,M04,Arrival,Sci-Fi,5.0
+U001,M01,Inception,Sci-Fi,4.0
+U001,M09,Gladiator,Action,2.0
+U001,M08,John Wick,Action,3.0
+U001,M22,Gone Girl,Mystery,3.0
+U001,M05,Blade Runner 2049,Sci-Fi,4.0
+U001,M25,The Prestige,Mystery,3.0
+U001,M18,Spirited Away,Animation,4.0
+U001,M03,The Matrix,Sci-Fi,4.0
+U001,M14,Whiplash,Drama,4.0
+U001,M24,Se7en,Mystery,4.0
+U001,M15,Parasite,Drama,3.0
+U001,M02,Interstellar,Sci-Fi,4.0
+U001,M19,WALL-E,Animation,5.0
+U001,M12,Forrest Gump,Drama,3.0
+U002,M13,The Social Network,Drama,1.0
+U002,M04,Arrival,Sci-Fi,2.0
+U002,M12,Forrest Gump,Drama,3.0
+U002,M23,Shutter Island,Mystery,4.0
+U002,M20,Coco,Animation,3.0
+U002,M09,Gladiator,Action,4.0
+U002,M02,Interstellar,Sci-Fi,1.0
+U002,M15,Parasite,Drama,4.0
+U002,M24,Se7en,Mystery,4.0
+U002,M25,The Prestige,Mystery,5.0
+U003,M08,John Wick,Action,3.0
+U003,M04,Arrival,Sci-Fi,2.0
+U003,M13,The Social Network,Drama,5.0
+U003,M09,Gladiator,Action,2.0
+U003,M15,Parasite,Drama,5.0
+U003,M12,Forrest Gump,Drama,5.0
+U003,M06,The Dark Knight,Action,3.0
+U003,M20,Coco,Animation,3.0
+U003,M18,Spirited Away,Animation,4.0
+U003,M07,Mad Max: Fury Road,Action,4.0
+U003,M11,The Shawshank Redemption,Drama,5.0
+U003,M05,Blade Runner 2049,Sci-Fi,2.0
+U003,M17,Spider-Man: Into the Spider-Verse,Animation,1.0
+U003,M21,Knives Out,Mystery,3.0
+U003,M23,Shutter Island,Mystery,2.0
+U003,M02,Interstellar,Sci-Fi,2.0
+U004,M23,Shutter Island,Mystery,2.0
+U004,M11,The Shawshank Redemption,Drama,3.0
+U004,M07,Mad Max: Fury Road,Action,4.0
+U004,M21,Knives Out,Mystery,3.0
+U004,M16,Toy Story,Animation,4.0
+U004,M13,The Social Network,Drama,5.0
+U004,M15,Parasite,Drama,3.0
+U004,M05,Blade Runner 2049,Sci-Fi,1.0
+U004,M09,Gladiator,Action,1.0
+U004,M18,Spirited Away,Animation,4.0
+U004,M04,Arrival,Sci-Fi,3.0
+U004,M12,Forrest Gump,Drama,4.0
+U004,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U004,M20,Coco,Animation,4.0
+U005,M20,Coco,Animation,2.0
+U005,M15,Parasite,Drama,1.0
+U005,M17,Spider-Man: Into the Spider-Verse,Animation,4.0
+U005,M09,Gladiator,Action,4.0
+U005,M18,Spirited Away,Animation,5.0
+U005,M01,Inception,Sci-Fi,4.0
+U005,M04,Arrival,Sci-Fi,3.0
+U005,M21,Knives Out,Mystery,4.0
+U005,M22,Gone Girl,Mystery,5.0
+U005,M11,The Shawshank Redemption,Drama,4.0
+U005,M02,Interstellar,Sci-Fi,3.0
+U005,M05,Blade Runner 2049,Sci-Fi,2.0
+U005,M07,Mad Max: Fury Road,Action,3.0
+U006,M18,Spirited Away,Animation,1.0
+U006,M17,Spider-Man: Into the Spider-Verse,Animation,4.0
+U006,M01,Inception,Sci-Fi,5.0
+U006,M20,Coco,Animation,1.0
+U006,M11,The Shawshank Redemption,Drama,3.0
+U006,M16,Toy Story,Animation,1.0
+U006,M23,Shutter Island,Mystery,4.0
+U006,M04,Arrival,Sci-Fi,5.0
+U006,M12,Forrest Gump,Drama,2.0
+U006,M10,Top Gun: Maverick,Action,3.0
+U006,M25,The Prestige,Mystery,3.0
+U007,M17,Spider-Man: Into the Spider-Verse,Animation,3.0
+U007,M20,Coco,Animation,2.0
+U007,M14,Whiplash,Drama,1.0
+U007,M07,Mad Max: Fury Road,Action,4.0
+U007,M18,Spirited Away,Animation,3.0
+U007,M22,Gone Girl,Mystery,3.0
+U007,M10,Top Gun: Maverick,Action,4.0
+U007,M13,The Social Network,Drama,4.0
+U007,M12,Forrest Gump,Drama,1.0
+U007,M15,Parasite,Drama,1.0
+U007,M16,Toy Story,Animation,1.0
+U007,M09,Gladiator,Action,4.0
+U008,M08,John Wick,Action,1.0
+U008,M09,Gladiator,Action,3.0
+U008,M22,Gone Girl,Mystery,3.0
+U008,M16,Toy Story,Animation,3.0
+U008,M07,Mad Max: Fury Road,Action,4.0
+U008,M18,Spirited Away,Animation,4.0
+U008,M05,Blade Runner 2049,Sci-Fi,5.0
+U008,M23,Shutter Island,Mystery,1.0
+U008,M25,The Prestige,Mystery,3.0
+U008,M20,Coco,Animation,3.0
+U008,M13,The Social Network,Drama,5.0
+U008,M21,Knives Out,Mystery,2.0
+U008,M04,Arrival,Sci-Fi,2.0
+U008,M02,Interstellar,Sci-Fi,3.0
+U009,M06,The Dark Knight,Action,2.0
+U009,M09,Gladiator,Action,3.0
+U009,M15,Parasite,Drama,2.0
+U009,M08,John Wick,Action,3.0
+U009,M03,The Matrix,Sci-Fi,1.0
+U009,M23,Shutter Island,Mystery,3.0
+U009,M18,Spirited Away,Animation,5.0
+U009,M04,Arrival,Sci-Fi,2.0
+U009,M02,Interstellar,Sci-Fi,4.0
+U009,M01,Inception,Sci-Fi,3.0
+U009,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U009,M13,The Social Network,Drama,5.0
+U009,M19,WALL-E,Animation,5.0
+U010,M22,Gone Girl,Mystery,5.0
+U010,M23,Shutter Island,Mystery,5.0
+U010,M16,Toy Story,Animation,2.0
+U010,M05,Blade Runner 2049,Sci-Fi,5.0
+U010,M07,Mad Max: Fury Road,Action,1.0
+U010,M10,Top Gun: Maverick,Action,2.0
+U010,M21,Knives Out,Mystery,5.0
+U010,M02,Interstellar,Sci-Fi,4.0
+U010,M18,Spirited Away,Animation,2.0
+U010,M11,The Shawshank Redemption,Drama,2.0
+U010,M01,Inception,Sci-Fi,4.0
+U010,M15,Parasite,Drama,2.0
+U010,M20,Coco,Animation,3.0
+U010,M08,John Wick,Action,3.0
+U011,M22,Gone Girl,Mystery,3.0
+U011,M19,WALL-E,Animation,3.0
+U011,M24,Se7en,Mystery,5.0
+U011,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U011,M11,The Shawshank Redemption,Drama,1.0
+U011,M09,Gladiator,Action,3.0
+U011,M07,Mad Max: Fury Road,Action,3.0
+U011,M21,Knives Out,Mystery,1.0
+U011,M08,John Wick,Action,3.0
+U011,M20,Coco,Animation,3.0
+U011,M23,Shutter Island,Mystery,2.0
+U011,M03,The Matrix,Sci-Fi,4.0
+U011,M18,Spirited Away,Animation,1.0
+U012,M12,Forrest Gump,Drama,2.0
+U012,M10,Top Gun: Maverick,Action,4.0
+U012,M06,The Dark Knight,Action,4.0
+U012,M15,Parasite,Drama,3.0
+U012,M18,Spirited Away,Animation,2.0
+U012,M24,Se7en,Mystery,3.0
+U012,M17,Spider-Man: Into the Spider-Verse,Animation,4.0
+U012,M01,Inception,Sci-Fi,2.0
+U012,M20,Coco,Animation,3.0
+U012,M04,Arrival,Sci-Fi,2.0
+U012,M22,Gone Girl,Mystery,3.0
+U013,M02,Interstellar,Sci-Fi,1.0
+U013,M03,The Matrix,Sci-Fi,1.0
+U013,M21,Knives Out,Mystery,4.0
+U013,M14,Whiplash,Drama,5.0
+U013,M09,Gladiator,Action,3.0
+U013,M25,The Prestige,Mystery,4.0
+U013,M01,Inception,Sci-Fi,3.0
+U013,M11,The Shawshank Redemption,Drama,4.0
+U013,M05,Blade Runner 2049,Sci-Fi,2.0
+U013,M23,Shutter Island,Mystery,3.0
+U013,M24,Se7en,Mystery,4.0
+U013,M12,Forrest Gump,Drama,5.0
+U013,M08,John Wick,Action,4.0
+U013,M16,Toy Story,Animation,4.0
+U013,M07,Mad Max: Fury Road,Action,2.0
+U013,M22,Gone Girl,Mystery,2.0
+U014,M12,Forrest Gump,Drama,2.0
+U014,M18,Spirited Away,Animation,5.0
+U014,M14,Whiplash,Drama,4.0
+U014,M20,Coco,Animation,5.0
+U014,M05,Blade Runner 2049,Sci-Fi,4.0
+U014,M08,John Wick,Action,4.0
+U014,M06,The Dark Knight,Action,2.0
+U014,M19,WALL-E,Animation,4.0
+U014,M23,Shutter Island,Mystery,4.0
+U014,M01,Inception,Sci-Fi,3.0
+U015,M16,Toy Story,Animation,3.0
+U015,M08,John Wick,Action,2.0
+U015,M07,Mad Max: Fury Road,Action,1.0
+U015,M15,Parasite,Drama,4.0
+U015,M12,Forrest Gump,Drama,3.0
+U015,M10,Top Gun: Maverick,Action,3.0
+U015,M24,Se7en,Mystery,5.0
+U015,M19,WALL-E,Animation,4.0
+U015,M01,Inception,Sci-Fi,3.0
+U015,M23,Shutter Island,Mystery,4.0
+U016,M06,The Dark Knight,Action,2.0
+U016,M19,WALL-E,Animation,4.0
+U016,M09,Gladiator,Action,2.0
+U016,M02,Interstellar,Sci-Fi,4.0
+U016,M04,Arrival,Sci-Fi,5.0
+U016,M20,Coco,Animation,3.0
+U016,M14,Whiplash,Drama,4.0
+U016,M12,Forrest Gump,Drama,4.0
+U016,M11,The Shawshank Redemption,Drama,5.0
+U016,M24,Se7en,Mystery,4.0
+U016,M10,Top Gun: Maverick,Action,2.0
+U016,M23,Shutter Island,Mystery,3.0
+U017,M11,The Shawshank Redemption,Drama,2.0
+U017,M20,Coco,Animation,4.0
+U017,M25,The Prestige,Mystery,3.0
+U017,M22,Gone Girl,Mystery,4.0
+U017,M04,Arrival,Sci-Fi,2.0
+U017,M10,Top Gun: Maverick,Action,5.0
+U017,M17,Spider-Man: Into the Spider-Verse,Animation,3.0
+U017,M24,Se7en,Mystery,4.0
+U017,M14,Whiplash,Drama,3.0
+U017,M23,Shutter Island,Mystery,2.0
+U017,M07,Mad Max: Fury Road,Action,5.0
+U017,M12,Forrest Gump,Drama,3.0
+U017,M05,Blade Runner 2049,Sci-Fi,3.0
+U017,M09,Gladiator,Action,5.0
+U017,M03,The Matrix,Sci-Fi,4.0
+U018,M16,Toy Story,Animation,2.0
+U018,M24,Se7en,Mystery,1.0
+U018,M06,The Dark Knight,Action,5.0
+U018,M22,Gone Girl,Mystery,3.0
+U018,M03,The Matrix,Sci-Fi,4.0
+U018,M10,Top Gun: Maverick,Action,3.0
+U018,M17,Spider-Man: Into the Spider-Verse,Animation,4.0
+U018,M11,The Shawshank Redemption,Drama,5.0
+U018,M21,Knives Out,Mystery,4.0
+U018,M08,John Wick,Action,3.0
+U018,M18,Spirited Away,Animation,3.0
+U018,M05,Blade Runner 2049,Sci-Fi,2.0
+U018,M04,Arrival,Sci-Fi,4.0
+U018,M13,The Social Network,Drama,5.0
+U019,M25,The Prestige,Mystery,5.0
+U019,M04,Arrival,Sci-Fi,3.0
+U019,M14,Whiplash,Drama,5.0
+U019,M08,John Wick,Action,4.0
+U019,M06,The Dark Knight,Action,3.0
+U019,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U019,M15,Parasite,Drama,3.0
+U019,M02,Interstellar,Sci-Fi,4.0
+U019,M22,Gone Girl,Mystery,3.0
+U019,M24,Se7en,Mystery,4.0
+U019,M20,Coco,Animation,5.0
+U019,M03,The Matrix,Sci-Fi,3.0
+U019,M13,The Social Network,Drama,2.0
+U019,M19,WALL-E,Animation,4.0
+U019,M11,The Shawshank Redemption,Drama,3.0
+U019,M09,Gladiator,Action,4.0
+U020,M16,Toy Story,Animation,2.0
+U020,M21,Knives Out,Mystery,5.0
+U020,M08,John Wick,Action,2.0
+U020,M09,Gladiator,Action,2.0
+U020,M15,Parasite,Drama,3.0
+U020,M03,The Matrix,Sci-Fi,3.0
+U020,M10,Top Gun: Maverick,Action,3.0
+U020,M23,Shutter Island,Mystery,4.0
+U020,M22,Gone Girl,Mystery,5.0
+U020,M11,The Shawshank Redemption,Drama,3.0
+U020,M06,The Dark Knight,Action,4.0
+U020,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U020,M02,Interstellar,Sci-Fi,1.0
+U020,M20,Coco,Animation,4.0
+U021,M13,The Social Network,Drama,1.0
+U021,M16,Toy Story,Animation,3.0
+U021,M01,Inception,Sci-Fi,5.0
+U021,M12,Forrest Gump,Drama,3.0
+U021,M10,Top Gun: Maverick,Action,2.0
+U021,M25,The Prestige,Mystery,3.0
+U021,M14,Whiplash,Drama,2.0
+U021,M18,Spirited Away,Animation,3.0
+U021,M08,John Wick,Action,1.0
+U021,M24,Se7en,Mystery,3.0
+U021,M04,Arrival,Sci-Fi,5.0
+U021,M05,Blade Runner 2049,Sci-Fi,4.0
+U021,M07,Mad Max: Fury Road,Action,3.0
+U021,M17,Spider-Man: Into the Spider-Verse,Animation,2.0
+U022,M06,The Dark Knight,Action,4.0
+U022,M02,Interstellar,Sci-Fi,1.0
+U022,M09,Gladiator,Action,4.0
+U022,M13,The Social Network,Drama,3.0
+U022,M11,The Shawshank Redemption,Drama,5.0
+U022,M07,Mad Max: Fury Road,Action,4.0
+U022,M15,Parasite,Drama,4.0
+U022,M21,Knives Out,Mystery,4.0
+U022,M18,Spirited Away,Animation,4.0
+U022,M22,Gone Girl,Mystery,4.0
+U022,M05,Blade Runner 2049,Sci-Fi,5.0
+U022,M16,Toy Story,Animation,2.0
+U022,M20,Coco,Animation,1.0
+U023,M08,John Wick,Action,3.0
+U023,M05,Blade Runner 2049,Sci-Fi,5.0
+U023,M16,Toy Story,Animation,4.0
+U023,M22,Gone Girl,Mystery,4.0
+U023,M04,Arrival,Sci-Fi,2.0
+U023,M19,WALL-E,Animation,3.0
+U023,M07,Mad Max: Fury Road,Action,3.0
+U023,M15,Parasite,Drama,5.0
+U023,M09,Gladiator,Action,3.0
+U023,M12,Forrest Gump,Drama,5.0
+U023,M03,The Matrix,Sci-Fi,3.0
+U024,M07,Mad Max: Fury Road,Action,3.0
+U024,M03,The Matrix,Sci-Fi,3.0
+U024,M19,WALL-E,Animation,5.0
+U024,M21,Knives Out,Mystery,4.0
+U024,M08,John Wick,Action,2.0
+U024,M04,Arrival,Sci-Fi,5.0
+U024,M10,Top Gun: Maverick,Action,3.0
+U024,M20,Coco,Animation,5.0
+U024,M02,Interstellar,Sci-Fi,4.0
+U024,M12,Forrest Gump,Drama,3.0
+U024,M09,Gladiator,Action,4.0
+U024,M25,The Prestige,Mystery,5.0
+U024,M11,The Shawshank Redemption,Drama,2.0
+U024,M06,The Dark Knight,Action,4.0
+U024,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U025,M15,Parasite,Drama,3.0
+U025,M14,Whiplash,Drama,3.0
+U025,M19,WALL-E,Animation,1.0
+U025,M09,Gladiator,Action,4.0
+U025,M11,The Shawshank Redemption,Drama,2.0
+U025,M08,John Wick,Action,2.0
+U025,M03,The Matrix,Sci-Fi,4.0
+U025,M22,Gone Girl,Mystery,4.0
+U025,M25,The Prestige,Mystery,5.0
+U025,M20,Coco,Animation,4.0
+U025,M13,The Social Network,Drama,2.0
+U025,M16,Toy Story,Animation,1.0
+U025,M10,Top Gun: Maverick,Action,5.0
+U026,M08,John Wick,Action,1.0
+U026,M24,Se7en,Mystery,2.0
+U026,M14,Whiplash,Drama,4.0
+U026,M16,Toy Story,Animation,3.0
+U026,M18,Spirited Away,Animation,3.0
+U026,M25,The Prestige,Mystery,3.0
+U026,M22,Gone Girl,Mystery,3.0
+U026,M19,WALL-E,Animation,3.0
+U026,M15,Parasite,Drama,4.0
+U026,M01,Inception,Sci-Fi,4.0
+U027,M15,Parasite,Drama,4.0
+U027,M09,Gladiator,Action,5.0
+U027,M10,Top Gun: Maverick,Action,5.0
+U027,M24,Se7en,Mystery,2.0
+U027,M08,John Wick,Action,4.0
+U027,M04,Arrival,Sci-Fi,2.0
+U027,M07,Mad Max: Fury Road,Action,4.0
+U027,M11,The Shawshank Redemption,Drama,2.0
+U027,M20,Coco,Animation,1.0
+U027,M06,The Dark Knight,Action,5.0
+U027,M17,Spider-Man: Into the Spider-Verse,Animation,2.0
+U027,M25,The Prestige,Mystery,5.0
+U027,M12,Forrest Gump,Drama,3.0
+U027,M21,Knives Out,Mystery,4.0
+U027,M05,Blade Runner 2049,Sci-Fi,2.0
+U028,M25,The Prestige,Mystery,3.0
+U028,M16,Toy Story,Animation,1.0
+U028,M04,Arrival,Sci-Fi,3.0
+U028,M01,Inception,Sci-Fi,1.0
+U028,M19,WALL-E,Animation,2.0
+U028,M10,Top Gun: Maverick,Action,3.0
+U028,M24,Se7en,Mystery,3.0
+U028,M21,Knives Out,Mystery,5.0
+U028,M15,Parasite,Drama,4.0
+U028,M11,The Shawshank Redemption,Drama,5.0
+U028,M03,The Matrix,Sci-Fi,3.0
+U028,M22,Gone Girl,Mystery,4.0
+U028,M05,Blade Runner 2049,Sci-Fi,2.0
+U028,M08,John Wick,Action,3.0
+U028,M02,Interstellar,Sci-Fi,3.0
+U028,M18,Spirited Away,Animation,3.0
+U029,M19,WALL-E,Animation,4.0
+U029,M14,Whiplash,Drama,1.0
+U029,M10,Top Gun: Maverick,Action,3.0
+U029,M25,The Prestige,Mystery,3.0
+U029,M20,Coco,Animation,4.0
+U029,M02,Interstellar,Sci-Fi,2.0
+U029,M04,Arrival,Sci-Fi,4.0
+U029,M07,Mad Max: Fury Road,Action,4.0
+U029,M18,Spirited Away,Animation,5.0
+U029,M09,Gladiator,Action,4.0
+U029,M11,The Shawshank Redemption,Drama,5.0
+U029,M21,Knives Out,Mystery,4.0
+U029,M03,The Matrix,Sci-Fi,3.0
+U029,M22,Gone Girl,Mystery,4.0
+U029,M13,The Social Network,Drama,5.0
+U029,M16,Toy Story,Animation,5.0
+U030,M08,John Wick,Action,3.0
+U030,M21,Knives Out,Mystery,5.0
+U030,M05,Blade Runner 2049,Sci-Fi,2.0
+U030,M09,Gladiator,Action,3.0
+U030,M23,Shutter Island,Mystery,5.0
+U030,M03,The Matrix,Sci-Fi,3.0
+U030,M02,Interstellar,Sci-Fi,4.0
+U030,M06,The Dark Knight,Action,4.0
+U030,M10,Top Gun: Maverick,Action,3.0
+U030,M17,Spider-Man: Into the Spider-Verse,Animation,1.0
+U030,M25,The Prestige,Mystery,4.0
+U030,M19,WALL-E,Animation,4.0
+U030,M15,Parasite,Drama,4.0
+U030,M12,Forrest Gump,Drama,3.0
+U031,M25,The Prestige,Mystery,2.0
+U031,M22,Gone Girl,Mystery,3.0
+U031,M09,Gladiator,Action,3.0
+U031,M19,WALL-E,Animation,3.0
+U031,M02,Interstellar,Sci-Fi,4.0
+U031,M06,The Dark Knight,Action,3.0
+U031,M16,Toy Story,Animation,3.0
+U031,M17,Spider-Man: Into the Spider-Verse,Animation,4.0
+U031,M15,Parasite,Drama,4.0
+U031,M23,Shutter Island,Mystery,3.0
+U032,M16,Toy Story,Animation,4.0
+U032,M10,Top Gun: Maverick,Action,4.0
+U032,M22,Gone Girl,Mystery,4.0
+U032,M13,The Social Network,Drama,3.0
+U032,M18,Spirited Away,Animation,1.0
+U032,M02,Interstellar,Sci-Fi,3.0
+U032,M15,Parasite,Drama,3.0
+U032,M03,The Matrix,Sci-Fi,3.0
+U032,M11,The Shawshank Redemption,Drama,3.0
+U032,M09,Gladiator,Action,4.0
+U032,M06,The Dark Knight,Action,4.0
+U032,M20,Coco,Animation,2.0
+U032,M23,Shutter Island,Mystery,2.0
+U032,M07,Mad Max: Fury Road,Action,5.0
+U032,M25,The Prestige,Mystery,3.0
+U033,M21,Knives Out,Mystery,2.0
+U033,M20,Coco,Animation,4.0
+U033,M08,John Wick,Action,2.0
+U033,M06,The Dark Knight,Action,5.0
+U033,M10,Top Gun: Maverick,Action,3.0
+U033,M18,Spirited Away,Animation,2.0
+U033,M01,Inception,Sci-Fi,5.0
+U033,M24,Se7en,Mystery,2.0
+U033,M14,Whiplash,Drama,5.0
+U033,M03,The Matrix,Sci-Fi,3.0
+U034,M16,Toy Story,Animation,5.0
+U034,M08,John Wick,Action,3.0
+U034,M15,Parasite,Drama,4.0
+U034,M18,Spirited Away,Animation,4.0
+U034,M05,Blade Runner 2049,Sci-Fi,1.0
+U034,M13,The Social Network,Drama,4.0
+U034,M07,Mad Max: Fury Road,Action,4.0
+U034,M17,Spider-Man: Into the Spider-Verse,Animation,5.0
+U034,M21,Knives Out,Mystery,4.0
+U034,M03,The Matrix,Sci-Fi,4.0
+U034,M22,Gone Girl,Mystery,3.0
+U034,M20,Coco,Animation,5.0
+U034,M14,Whiplash,Drama,3.0
+U035,M18,Spirited Away,Animation,5.0
+U035,M13,The Social Network,Drama,4.0
+U035,M15,Parasite,Drama,4.0
+U035,M11,The Shawshank Redemption,Drama,2.0
+U035,M07,Mad Max: Fury Road,Action,5.0
+U035,M08,John Wick,Action,2.0
+U035,M19,WALL-E,Animation,5.0
+U035,M24,Se7en,Mystery,4.0
+U035,M20,Coco,Animation,2.0
+U035,M14,Whiplash,Drama,4.0
+U035,M01,Inception,Sci-Fi,1.0
+U035,M06,The Dark Knight,Action,5.0
+U035,M12,Forrest Gump,Drama,1.0
+U035,M17,Spider-Man: Into the Spider-Verse,Animation,2.0
+U035,M21,Knives Out,Mystery,5.0
+U035,M22,Gone Girl,Mystery,5.0
+U036,M16,Toy Story,Animation,3.0
+U036,M09,Gladiator,Action,4.0
+U036,M11,The Shawshank Redemption,Drama,3.0
+U036,M20,Coco,Animation,3.0
+U036,M13,The Social Network,Drama,3.0
+U036,M03,The Matrix,Sci-Fi,4.0
+U036,M23,Shutter Island,Mystery,4.0
+U036,M18,Spirited Away,Animation,2.0
+U036,M21,Knives Out,Mystery,2.0
+U036,M19,WALL-E,Animation,1.0
+U037,M25,The Prestige,Mystery,4.0
+U037,M21,Knives Out,Mystery,2.0
+U037,M23,Shutter Island,Mystery,3.0
+U037,M04,Arrival,Sci-Fi,2.0
+U037,M15,Parasite,Drama,3.0
+U037,M06,The Dark Knight,Action,5.0
+U037,M10,Top Gun: Maverick,Action,5.0
+U037,M01,Inception,Sci-Fi,2.0
+U037,M02,Interstellar,Sci-Fi,1.0
+U037,M11,The Shawshank Redemption,Drama,4.0
+U038,M22,Gone Girl,Mystery,5.0
+U038,M08,John Wick,Action,4.0
+U038,M16,Toy Story,Animation,2.0
+U038,M19,WALL-E,Animation,3.0
+U038,M05,Blade Runner 2049,Sci-Fi,3.0
+U038,M24,Se7en,Mystery,3.0
+U038,M15,Parasite,Drama,5.0
+U038,M09,Gladiator,Action,3.0
+U038,M25,The Prestige,Mystery,2.0
+U038,M18,Spirited Away,Animation,4.0
+U038,M11,The Shawshank Redemption,Drama,4.0
+U038,M01,Inception,Sci-Fi,3.0
+U038,M13,The Social Network,Drama,5.0
+U038,M20,Coco,Animation,2.0
+U039,M12,Forrest Gump,Drama,3.0
+U039,M19,WALL-E,Animation,5.0
+U039,M10,Top Gun: Maverick,Action,3.0
+U039,M23,Shutter Island,Mystery,3.0
+U039,M01,Inception,Sci-Fi,4.0
+U039,M13,The Social Network,Drama,4.0
+U039,M09,Gladiator,Action,4.0
+U039,M21,Knives Out,Mystery,4.0
+U039,M02,Interstellar,Sci-Fi,3.0
+U039,M16,Toy Story,Animation,5.0
+U039,M14,Whiplash,Drama,3.0
+U039,M05,Blade Runner 2049,Sci-Fi,3.0
+U039,M20,Coco,Animation,5.0
+U039,M04,Arrival,Sci-Fi,3.0
+U040,M05,Blade Runner 2049,Sci-Fi,4.0
+U040,M03,The Matrix,Sci-Fi,3.0
+U040,M10,Top Gun: Maverick,Action,2.0
+U040,M11,The Shawshank Redemption,Drama,5.0
+U040,M14,Whiplash,Drama,2.0
+U040,M06,The Dark Knight,Action,5.0
+U040,M07,Mad Max: Fury Road,Action,4.0
+U040,M25,The Prestige,Mystery,5.0
+U040,M12,Forrest Gump,Drama,5.0
+U040,M09,Gladiator,Action,5.0
+U040,M21,Knives Out,Mystery,5.0
+U040,M24,Se7en,Mystery,5.0
+U040,M18,Spirited Away,Animation,4.0
+U040,M08,John Wick,Action,1.0
+U040,M13,The Social Network,Drama,3.0

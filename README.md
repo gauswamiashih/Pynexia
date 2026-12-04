@@ -18,9 +18,9 @@ Windows-compatible real-time computer vision applications using OpenCV, MediaPip
 - `03-human-pose-estimation` — MediaPipe PoseLandmarker skeleton tracking & elbow/knee joint angle math
 - `04-ai-virtual-mouse` — Touchless cursor control, pinch clicking, and scrolling via MediaPipe HandLandmarker
 
-### [Week 3: AI-Based Phishing Detection System](./week3-phishing-detection/README.md)
-Production-ready ML security system for detecting phishing URLs with lexical/structural/domain feature extraction, model evaluation plots, and a Streamlit web UI:
-- `data/generate_dataset.py` — Balanced 2,400-URL dataset generator (`url`, `label`)
-- `src/feature_extraction.py` — 16 URL features (lengths, counts, HTTPS, IP, subdomains, entropy, suspicious keywords)
-- `src/train_model.py` — Logistic Regression & Random Forest training, metrics, and PNG plots
-- `src/predict.py` & `app.py` — Reusable inference module and minimalist Streamlit dashboard
+### Week 3: Machine Learning, Deep Learning & Predictive Systems
+All 4 Week 3 assignments implemented in Python:
+1. [**Recommendation System**](./week3-recommendation-system/README.md) (`week3-recommendation-system/`) — User-Based CF, Item-Based CF, and `TruncatedSVD` Matrix Factorization
+2. [**Image Captioning**](./week3-image-captioning/README.md) (`week3-image-captioning/`) — ResNet-50 visual feature extraction + `vit-gpt2` sequence decoder with side-by-side caption display
+3. [**AI-Based Phishing Detection System**](./week3-phishing-detection/README.md) (`week3-phishing-detection/`) — 16 URL features, Logistic Regression / Random Forest, evaluation plots, and Streamlit web UI
+4. [**AI PowerPoint Generator**](./week3-ai-powerpoint-generator/README.md) (`week3-ai-powerpoint-generator/`) — Topic-to-slide outline structuring and styled `.pptx` export via `python-pptx`
